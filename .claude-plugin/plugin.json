@@ -1,7 +1,7 @@
 {
   "name": "beckett",
   "displayName": "beckett",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Notes that organize themselves, plus your tasks and reminders, calendar, grocery lists, recipes and meal plans, watchlists, birthdays, and habits. Claude can find and update any of it.",
   "author": {
     "name": "beckett",
