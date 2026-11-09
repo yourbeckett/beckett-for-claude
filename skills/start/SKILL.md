@@ -26,7 +26,7 @@ description: "Set up beckett: check the connection, show how to connect if neede
    * **Saved links:** articles, videos, resources, and research to come back to
    * **Books, movies, and shows:** ratings and watch or read statuses
    * **Habits and trackers:** something they want to do regularly or keep an eye on, with a scheduled check-in if they'd like a nudge
-   * **Lifting:** a routine set up in the app based on their goals and preferences
+   * **Lifting:** a routine based on their goals and preferences, and workouts logged against it
    * **Cooking and meals:** finding or creating recipes, a meal plan based on their diet goals, or a grocery list based on recipes or the meal plan
 
    After they answer:

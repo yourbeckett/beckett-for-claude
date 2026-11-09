@@ -1,6 +1,6 @@
 ---
 name: habits
-description: "Log runs, sleep, mood, or any habit in beckett by saying what you did, then ask how the week went."
+description: "Log runs, workouts, sleep, mood, or any habit in beckett by saying what you did, then ask how the week went."
 ---
 
 # Habits and trackers
@@ -12,3 +12,4 @@ description: "Log runs, sleep, mood, or any habit in beckett by saying what you 
 - When beckett is connected, follow the shared rules in the use-beckett skill.
 - Log something the user did or measured, such as "I ran 3 miles" or "slept badly," as an entry on the matching habit or tracker with `beckett_tracker_write`. If none matches, offer to create one, such as a goal of three runs a week.
 - For questions like "how has my sleep been?", read that tracker's entries with `beckett_tracker_read` and `action: history`, then summarize what the entries show, without medical advice.
+- For lifting, start a workout tracker with `beckett_tracker_write` (`action: create`, `type: workout`) if they don't have one. Set up a routine from the days, exercises, and targets they give with `action: update` and `routine`, or change it with `routine_changes`. If they haven't said, ask about their goals, training days, and equipment instead of making up a program. Log a finished workout with each exercise and its sets, and the routine day if they named one. For a question about one exercise, such as how their squat is going, read it with `beckett_tracker_read` and `action: analyze`.
