@@ -1,8 +1,8 @@
 {
   "name": "beckett",
   "displayName": "beckett",
-  "version": "0.4.1",
-  "description": "Notes that organize themselves, plus your tasks and reminders, calendar, grocery lists, recipes and meal plans, watchlists, birthdays, and habits. Claude can find and update any of it.",
+  "version": "0.4.2",
+  "description": "Notes that organize themselves, plus your tasks and reminders, calendar, grocery lists, recipes and meal plans, watchlists, birthdays, and habits. Claude can find and update any of it. To start, select Connect on the plugin's Connectors tab and sign in or create an account.",
   "author": {
     "name": "beckett",
     "url": "https://yourbeckett.com"
