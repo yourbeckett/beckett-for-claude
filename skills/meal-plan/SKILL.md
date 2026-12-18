@@ -1,6 +1,6 @@
 ---
 name: meal-plan
-description: "Plan meals for the week in beckett and add the ingredients from saved recipes to the grocery list."
+description: "Meal planning with Claude. Save agreed dinners as recipes in beckett, add them to a meal plan and build a grocery list."
 ---
 
 # Meal plan
@@ -10,7 +10,7 @@ description: "Plan meals for the week in beckett and add the ingredients from sa
   - In Claude Code: run `/mcp`, choose **beckett**, and sign in.
   - Signing in creates a beckett account for anyone who doesn't have one, with a free week and no card.
 - When beckett is connected, follow the shared rules in the use-beckett skill.
-- Start from saved recipes: search them with `beckett_recipe_read`, and use what's saved, such as prep and cook times, tags, and loved recipes, to fit the week the user describes. Fill any gaps with meal ideas.
-- Create the plan with `beckett_meal_plan_write` and `create`, one entry per date and meal: a `recipe_ref` for a saved recipe, or a `name` for anything else.
-- Add what's needed to the active grocery list with `beckett_grocery_list_write`: `add_recipe_items` for saved recipes and `add_items` for the rest. Add to the existing active list even when it already has items; if several are active, use the first one listed. Use `build_grocery_list` on the plan only when no list is active.
-- Confirm the plan by day in a few short lines.
+- Plan around the user's dates and preferences. If they only want ideas, don't save anything. For a saved plan, reuse matching recipes from `beckett_recipe_read`. For each agreed new dinner, save the recipe first with `beckett_recipe_write` and `create`, including ingredient amounts and steps. Ask before inventing a recipe for a named dish. Reuse a single ref for repeat meals.
+- Create the plan with `beckett_meal_plan_write` and `entries` with `date`, `meal` and `recipe_ref`. Use a name alone for intentional entries such as eating out. Avoid duplicating meals in `recipe_refs`. If a recipe fails, keep successful refs and explain the gap before claiming the plan or shopping list is complete.
+- Build a grocery list only when asked. Find the active list with `beckett_grocery_list_read` (`action: list`, `status: active`). If several match, use the one they named or ask which to use. With a list, call `beckett_grocery_list_write` once with `action: add_recipe_items`, the list `ref` and distinct `recipe_refs`. With no active list, call `beckett_meal_plan_write` with `action: build_grocery_list` and the plan `ref`. Never do both for the same meals. Only linked recipes contribute ingredients. For explicitly requested extras, use the grocery-list skill.
+- Confirm the saved meals by day, any omissions and which list changed.

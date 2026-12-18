@@ -10,6 +10,6 @@ description: "Save a recipe to beckett from a link, a photo, or an idea, ready t
   - In Claude Code: run `/mcp`, choose **beckett**, and sign in.
   - Signing in creates a beckett account for anyone who doesn't have one, with a free week and no card.
 - When beckett is connected, follow the shared rules in the use-beckett skill.
-- Save recipes with `beckett_recipe_write` and `create`. For a link, pass it as `source_url`. For a photo or an idea, write out the name, ingredients, and steps, plus prep and cook minutes when you know them.
+- Save recipes with `beckett_recipe_write` and `create`. Include the name. For a link, pass it as `source_url`. For a photo or an idea, write out the name, ingredients with amounts, and steps, plus prep and cook minutes when you know them.
 - Find saved recipes with `beckett_recipe_read` and `search`, by name, ingredient, cuisine, tag, or `loved`.
-- After saving, offer to add the ingredients to the grocery list, as the grocery-list skill describes.
+- If they requested a meal plan or shopping list, pass the saved recipe ref to that workflow. On `recipe_details_required`, supply missing amounts or steps from the conversation or ask for them. Never re-save a recipe that already succeeded.

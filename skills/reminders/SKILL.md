@@ -14,3 +14,4 @@ description: "Add a to-do or reminder to beckett with a due date and alert time,
 - Appointments and other scheduled occurrences are events in `beckett_event_write`, not tasks.
 - To see what's due, read open tasks with `beckett_task_read`.
 - Times use the account's time zone in beckett. Don't ask for a time zone; write times without a UTC offset unless the user names a zone.
+- After saving a reminder or check-in, use the returned `reminder_delivery` and the use-beckett skill to say once how it will reach them. Never promise delivery in Claude.

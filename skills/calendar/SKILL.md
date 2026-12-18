@@ -15,3 +15,4 @@ description: "Add appointments and events to the beckett calendar, including one
 - To see a day or week, use `beckett_event_read` with `action: list` and `from_at` and `to_at` for that range.
 - To-dos with a due date are tasks, not events; see the reminders skill. Calendars themselves are containers in `beckett_calendar_write`.
 - Times use the account's time zone in beckett. Don't ask for a time zone; write times without a UTC offset unless the user names a zone.
+- After saving a reminder or check-in, use the returned `reminder_delivery` and the use-beckett skill to say once how it will reach them. Never promise delivery in Claude.

@@ -1,6 +1,6 @@
 ---
 name: habits
-description: "Log runs, workouts, sleep, mood, or any habit in beckett by saying what you did, then ask how the week went."
+description: "Plan a lifting routine, compare logged workouts to targets and adjust exercises or sets. Track habits, sleep, mood and other goals in beckett."
 ---
 
 # Habits and trackers
@@ -13,3 +13,5 @@ description: "Log runs, workouts, sleep, mood, or any habit in beckett by saying
 - Log something the user did or measured, such as "I ran 3 miles" or "slept badly," as an entry on the matching habit or tracker with `beckett_tracker_write`. If none matches, offer to create one, such as a goal of three runs a week.
 - For questions like "how has my sleep been?", read that tracker's entries with `beckett_tracker_read` and `action: history`, then summarize what the entries show, without medical advice.
 - For lifting, start a workout tracker with `beckett_tracker_write` (`action: create`, `type: workout`) if they don't have one. Set up a routine from the days, exercises, and targets they give with `action: update` and `routine`, or change it with `routine_changes`. If they haven't said, ask about their goals, training days, and equipment instead of making up a program. Log a finished workout with each exercise and its sets, and the routine day if they named one. For a question about one exercise, such as how their squat is going, read it with `beckett_tracker_read` and `action: analyze`.
+- For coaching, agree on a routine before saving it. Explain once that they can log sets in the beckett app. For a review, use `get` or `history` to compare recorded exercises, sets, reps and weights with the active routine. Missing data is unknown. Keep units intact. A review alone makes no changes.
+- For an agreed adjustment use `routine_changes` on the current tracker. Preserve unrelated days and exercises. A full `routine` replaces the active program, so use it only when requested. Never report changing macro targets.

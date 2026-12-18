@@ -1,6 +1,6 @@
 ---
 name: today
-description: "See your day in beckett: today's events, what's due, and what changed recently."
+description: "Plan a day or week around saved tasks, reminders and appointments. Review what's finished or still needs a date."
 ---
 
 # Today
@@ -10,7 +10,9 @@ description: "See your day in beckett: today's events, what's due, and what chan
   - In Claude Code: run `/mcp`, choose **beckett**, and sign in.
   - Signing in creates a beckett account for anyone who doesn't have one, with a free week and no card.
 - When beckett is connected, follow the shared rules in the use-beckett skill.
+- For weekly planning use the requested week instead of today's bounds. Include unfinished tasks and check for conflicts with appointments. Show a proposed schedule when asked to plan. Move, complete or reschedule only what the user requests.
+- For a full day overview, request the two independent reads together when supported. For a question about only tasks or only events, read just that record type.
 - Read today's events with `beckett_event_read`, from midnight today to midnight tomorrow in the user's time zone.
 - Read open tasks due today or overdue with `beckett_task_read`, with `due_before` set to the end of today.
-- Read recent changes with `beckett_get_activity`.
-- Summarize in a few short lines, most time-sensitive first, and point out what needs attention rather than listing everything.
+- Read recent changes with `beckett_get_activity` only if asked what changed.
+- If a read fails, say which part is unavailable. Summarize in a few short lines, most time-sensitive first, and point out what needs attention rather than listing everything.

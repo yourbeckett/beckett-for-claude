@@ -1,15 +1,15 @@
 {
   "name": "beckett",
   "displayName": "beckett",
-  "version": "0.4.2",
-  "description": "Notes that organize themselves, plus your tasks and reminders, calendar, grocery lists, recipes and meal plans, watchlists, birthdays, and habits. Claude can find and update any of it. To start, select Connect on the plugin's Connectors tab and sign in or create an account.",
+  "version": "0.5.0",
+  "description": "Save what you work on with Claude as projects, checklists, reminders, and more. Plan your week, organize notes, save recipes, build meal plans and grocery lists, or track your workouts. Open everything in beckett on your phone or computer and keep working on it with Claude.",
   "author": {
     "name": "beckett",
     "url": "https://yourbeckett.com"
   },
   "homepage": "https://yourbeckett.com",
   "license": "MIT",
-  "keywords": ["beckett", "notes", "tasks", "reminders", "calendar", "projects", "people", "relationships", "birthdays", "habits", "goals", "recipes", "meal-planning", "grocery-list", "books", "movies", "tv-shows", "watchlist", "reading-list", "bookmarks", "memory"],
+  "keywords": ["beckett", "notes", "tasks", "reminders", "calendar", "projects", "people", "relationships", "birthdays", "habits", "goals", "recipes", "meal-planning", "grocery-list", "books", "movies", "tv-shows", "watchlist", "reading-list", "bookmarks", "memory", "checklist", "meal planning", "workout", "trip planner"],
   "icon": "./.claude-plugin/icon.svg",
   "privacyPolicyUrl": "https://yourbeckett.com/privacy",
   "supportUrl": "https://yourbeckett.com/support",
