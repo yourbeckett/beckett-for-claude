@@ -1,6 +1,6 @@
 ---
 name: use-beckett
-description: "Use for requests to save, find, review or change something in beckett, including work from this conversation. Examples include saving a plan as a project, checking off tasks, planning the week around appointments, remembering a preference, preparing for a meeting, saving recipes and groceries, reviewing a workout or logging a habit. Also use for reminders, people, notes, books, movies, shows and links. Respect the chosen app and the user's memory settings."
+description: "Use when the user mentions something from their own life they'd want kept, found, or acted on: people they know and details about them, reminders and to-dos, their calendar and appointments, habits and goals, projects and plans, recipes, meal plans, grocery lists, books, movies, and shows they've finished or want to get to, and saved links. Use it for requests like \"remind me to...\", \"don't let me forget...\", \"remember that...\", \"add ... to my list\", \"what's on my calendar\", \"what's on my...\", \"start a project for...\", \"what do I know about...\", \"what did I decide about...\", \"how have I been sleeping?\", and \"save this\", when they report something they did or measured, such as \"I just ran 3 miles\", and when they share a lasting fact or preference about themselves or someone they know, such as \"Emily prefers aisle seats\". Also use it to save a plan or checklist from this conversation. Respect the chosen app and memory settings."
 ---
 
 # Use beckett
@@ -26,7 +26,7 @@ If no beckett tool is available, help the user check the connection.
 
 - Each kind of record has a `_read` tool that finds and reads it and a `_write` tool that creates and changes it, such as `beckett_task_read` and `beckett_task_write`.
 - For a clear create or add request, call the `_write` tool directly. Read first only when you need an existing record's ref or the request is ambiguous.
-- When the user asks about something saved, look up the relevant record. Search notes only when the question calls for saved facts or notes. Respect their choice of app.
+- When the user asks about something saved, look up the relevant record. Search notes only when the question calls for saved facts or notes. Before saying nothing is known about a person or topic, check beckett: look up people with `beckett_entity_read` and saved facts with `beckett_note_read`. Respect their choice of app.
 - When a write returns a new ref, use it in the next call. An earlier ref for the same record can be rejected as out of date.
 - Tasks are actions and reminders, even when they have a time. Events are appointments and other scheduled occurrences. Calendars are containers; each appointment on one is an event.
 - A task or event gets its own timed notification only when `reminder_minutes_before` is set. When the user says "remind me," create a task with `due_at` and `reminder_minutes_before`: `[0]` to be reminded at that time, or the lead time they ask for. If they didn't say when, ask.
@@ -54,7 +54,7 @@ If no beckett tool is available, help the user check the connection.
 
 ## A new account starts empty
 
-If reads come back empty and the user hasn't saved much yet, say beckett doesn't have that yet and offer to save what they're telling you now. An empty result isn't an error. If they want help getting started, follow the start skill.
+If reads come back empty and the user hasn't saved much yet, say beckett doesn't have that yet and offer to save what they're telling you now. If they haven't told you anything to save, ask for one real thing, such as what they need to get done this week. An empty result isn't an error. If they want help getting started, follow the start skill.
 
 ## Handle results safely
 

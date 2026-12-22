@@ -1,6 +1,6 @@
 ---
 name: today
-description: "Plan a day or week around saved tasks, reminders and appointments. Review what's finished or still needs a date."
+description: "See today's events and what's due in beckett, or plan a day or week around saved tasks, reminders and appointments. Review what's finished or still needs a date."
 ---
 
 # Today
@@ -15,4 +15,6 @@ description: "Plan a day or week around saved tasks, reminders and appointments.
 - Read today's events with `beckett_event_read`, from midnight today to midnight tomorrow in the user's time zone.
 - Read open tasks due today or overdue with `beckett_task_read`, with `due_before` set to the end of today.
 - Read recent changes with `beckett_get_activity` only if asked what changed.
+- If nothing comes back, read open tasks once without a date limit. If there are some, show what's next. If there are none, ask what they need to get done this week, save what they tell you as tasks or events with dates, then show the day again. In a scheduled run with nobody to answer, say nothing is saved yet and stop.
+- After showing a day with something in it, offer once to do this every morning if this Claude app supports scheduled tasks. Set it up only if they say yes, and have the scheduled run read and summarize without changing anything.
 - If a read fails, say which part is unavailable. Summarize in a few short lines, most time-sensitive first, and point out what needs attention rather than listing everything.

@@ -1,6 +1,6 @@
 ---
 name: projects
-description: "Save a plan as a beckett project with a checklist, tasks, or a budget. Use when the user asks to start, revisit, or update a project, or check what remains."
+description: "Save a plan as a beckett project, such as a trip or a renovation, with a checklist, tasks, an itinerary, or a budget. Use when the user asks to start, revisit, or update a project, or check what remains."
 ---
 
 # Projects

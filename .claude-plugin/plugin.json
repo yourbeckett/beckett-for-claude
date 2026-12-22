@@ -1,8 +1,8 @@
 {
   "name": "beckett",
   "displayName": "beckett",
-  "version": "0.5.0",
-  "description": "Save what you work on with Claude as projects, checklists, reminders, and more. Plan your week, organize notes, save recipes, build meal plans and grocery lists, or track your workouts. Open everything in beckett on your phone or computer and keep working on it with Claude.",
+  "version": "0.5.1",
+  "description": "Notes that organize themselves, plus your tasks and reminders, calendar, grocery lists, recipes and meal plans, watchlists, birthdays, and habits. Claude can find and update any of it.",
   "author": {
     "name": "beckett",
     "url": "https://yourbeckett.com"

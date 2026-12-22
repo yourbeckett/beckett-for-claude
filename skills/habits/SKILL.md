@@ -1,6 +1,6 @@
 ---
 name: habits
-description: "Plan a lifting routine, compare logged workouts to targets and adjust exercises or sets. Track habits, sleep, mood and other goals in beckett."
+description: "Log runs, workouts, sleep, mood, or any habit in beckett by saying what you did, then ask how the week went. Also plan a lifting routine, compare logged workouts to targets and adjust exercises or sets."
 ---
 
 # Habits and trackers
